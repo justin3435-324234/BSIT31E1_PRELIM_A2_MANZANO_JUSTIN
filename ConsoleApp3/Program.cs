@@ -57,5 +57,7 @@ class Program
         }
 
         Console.WriteLine("Program ended.");
+
+        ok
     }
 }
