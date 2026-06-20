@@ -1,4 +1,6 @@
-﻿using System;
+ok
+
+using System;
 
 class Program
 {
