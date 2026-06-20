@@ -1,4 +1,3 @@
-ok
 
 using System;
 
